@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+  ::selection {
+    background-color: #2d5f4c;
+    color: #f7f7f5;
+  }
+  :focus-visible {
+    outline: 2px solid #2d5f4c;
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  /* subtle grid-paper texture, used sparingly behind the hero */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, #e2e1dc 1px, transparent 1px),
+      linear-gradient(to bottom, #e2e1dc 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
