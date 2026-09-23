@@ -16,8 +16,9 @@ I bridge the gap between academic theory and real-world application,
 ensuring that every system I build is scalable, maintainable, 
 and visually striking.
 
-Second paragraph: current focus, what you're learning, or what kind of work
-you're looking for next.`
+I work across Java/Spring Boot, Laravel, React, Vue, TypeScript, Python and SQL. 
+I focus on reliable workflows, secure authentication, data isolation, automation and maintainable systems that 
+solve real business problems.`
 
 // status: 'live' (shipped, in use) | 'wip' (in progress) | 'archived' (done, not maintained)
 export const projects = [
@@ -32,14 +33,14 @@ export const projects = [
     codeUrl: 'https://github.com/VinMusau/wildwestadv',
   },
   {
-    slug: 'safety',
-    name: 'Terra-go',
+    slug: 'efficiency',
+    name: 'TeamFlow',
     status: 'live',
-    summary: 'A UI template for the Terra Go application for child tracking and location updates with live maps',
-    stack: ['React', 'Tailwind'],
-    image: '/projects/terrago.png',
-    demoUrl: 'https://demo.goterrago.com/',
-    codeUrl: 'https://github.com/VinMusau/Go-Experience',
+    summary: 'A collaborative project and Task Management Application for teams to streamline their workflow and enhance productivity.',
+    stack: ['React', 'Tailwind', 'Node', 'MongoDB', 'Express'],
+    image: '/projects/teamflow.png',
+    demoUrl: 'https://teamflow-six-phi.vercel.app/',
+    codeUrl: 'https://github.com/VinMusau/teamflow',
   },
   {
     slug: 'ticketing',
