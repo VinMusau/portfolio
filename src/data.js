@@ -7,7 +7,7 @@ export const profile = {
   email: 'vincent.musau404@gmail.com',
   github: 'https://github.com/VinMusau',
   linkedin: 'https://linkedin.com/in/vincent-john',
-  resumeUrl: '', 
+  resumeUrl: 'https://docs.google.com/document/d/1mtKfrtHXLnCQCoWy4u-2LPcwlgRDduLF/edit?usp=sharing&ouid=105329656525337174112&rtpof=true&sd=true', 
 }
 
 export const about = `My journey started with the fundamentals of algorithms and data structures, 
@@ -45,7 +45,7 @@ export const projects = [
   {
     slug: 'ticketing',
     name: 'TikitiHub',
-    status: 'wip',
+    status: 'live',
     summary: 'Self-hosted event ticket manager with organiser dashboard and user portal for ticket purchases.',
     stack: ['Spring', 'React', 'MySQL'],
     image: '/projects/tikitihub.png',
@@ -65,8 +65,8 @@ export const projects = [
 ]
 
 export const skills = [
-  { category: 'Languages', items: ['JavaScript', 'TypeScript', 'Java', 'SQL', 'PHP'] },
+  { category: 'Languages', items: ['TypeScript', 'JavaScript', 'Java', 'SQL', 'PHP'] },
   { category: 'Frontend', items: ['React', 'Tailwind CSS', 'Vite', 'Vue'] },
-  { category: 'Backend', items: ['Laravel', 'PostgreSQL', 'MySQL', 'REST APIs', 'Spring Boot'] },
-  { category: 'Tools', items: ['Git', 'Docker', 'Linux'] },
+  { category: 'Backend', items: ['Java', 'PHP', 'PostgreSQL/ MySQL', 'REST APIs', 'Spring Boot', 'Laravel'] },
+  { category: 'Tools', items: ['Git', 'Docker', 'Linux', 'MERN'] },
 ]
