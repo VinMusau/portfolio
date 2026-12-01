@@ -68,5 +68,5 @@ export const skills = [
   { category: 'Languages', items: ['TypeScript', 'JavaScript', 'Java', 'SQL', 'PHP'] },
   { category: 'Frontend', items: ['React', 'Tailwind CSS', 'Vite', 'Vue'] },
   { category: 'Backend', items: ['Java', 'PHP', 'PostgreSQL', 'MySQL', 'REST APIs', 'Spring Boot', 'Laravel'] },
-  { category: 'Tools', items: ['Git', 'Docker', 'Linux', 'MERN'] },
+  { category: 'Tools', items: ['Git', 'Docker', 'Linux', 'Node.js', 'Express', 'MongoDB'] },
 ]

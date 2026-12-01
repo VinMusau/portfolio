@@ -22,6 +22,9 @@ const PATHS = {
   Git: 'git/git-original.svg',
   Docker: 'docker/docker-original.svg',
   Linux: 'linux/linux-original.svg',
+  'Node.js': 'nodejs/nodejs-original.svg',
+  'Express': 'express/express-plain.svg',
+  'MongoDB': 'mongodb/mongodb-original.svg',
 }
 
 export function skillLogoUrl(name) {
