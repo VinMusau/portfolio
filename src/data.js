@@ -48,7 +48,7 @@ export const projects = [
     status: 'wip',
     summary: 'Self-hosted event ticket manager with organiser dashboard and user portal for ticket purchases.',
     stack: ['Spring', 'React', 'MySQL'],
-    image: '',
+    image: '/projects/tikitihub.png',
     demoUrl: '',
     codeUrl: 'https://github.com/VinMusau/tikitiHub',
   },
