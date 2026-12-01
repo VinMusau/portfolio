@@ -67,6 +67,6 @@ export const projects = [
 export const skills = [
   { category: 'Languages', items: ['JavaScript', 'TypeScript', 'Java', 'SQL', 'PHP'] },
   { category: 'Frontend', items: ['React', 'Tailwind CSS', 'Vite', 'Vue'] },
-  { category: 'Backend', items: ['Laravel', 'PostgreSQL/ MySQL', 'REST APIs', 'Spring Boot'] },
+  { category: 'Backend', items: ['Laravel', 'PostgreSQL', 'MySQL', 'REST APIs', 'Spring Boot'] },
   { category: 'Tools', items: ['Git', 'Docker', 'Linux'] },
 ]
