@@ -25,6 +25,8 @@ const PATHS = {
   'Node.js': 'nodejs/nodejs-original.svg',
   'Express': 'express/express-plain.svg',
   'MongoDB': 'mongodb/mongodb-original.svg',
+  'C#': 'csharp/csharp-original.svg',
+  '.NET': 'dotnetcore/dotnetcore-original.svg'
 }
 
 export function skillLogoUrl(name) {
