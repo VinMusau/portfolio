@@ -6,7 +6,7 @@ export const profile = {
   location: 'Nairobi, Kenya', 
   email: 'vincent.musau404@gmail.com',
   github: 'https://github.com/VinMusau',
-  linkedin: 'https://linkedin.com/in/vincent-john',
+  linkedin: 'https://linkedin.com/in/vincent-john-b883a1209',
   resumeUrl: 'https://docs.google.com/document/d/1mtKfrtHXLnCQCoWy4u-2LPcwlgRDduLF/edit?usp=sharing&ouid=105329656525337174112&rtpof=true&sd=true', 
 }
 
@@ -65,8 +65,8 @@ export const projects = [
 ]
 
 export const skills = [
-  { category: 'Languages', items: ['TypeScript', 'JavaScript', 'Java', 'SQL', 'PHP'] },
+  { category: 'Languages', items: ['TypeScript', 'JavaScript', 'Java', 'SQL', 'PHP', 'C#'] },
   { category: 'Frontend', items: ['React', 'Tailwind CSS', 'Vite', 'Vue'] },
-  { category: 'Backend', items: ['Java', 'PHP', 'PostgreSQL', 'MySQL', 'REST APIs', 'Spring Boot', 'Laravel'] },
+  { category: 'Backend', items: ['Java', 'PHP', 'PostgreSQL', 'MySQL', 'REST APIs', 'Spring Boot', 'Laravel', 'C#', '.NET'] },
   { category: 'Tools', items: ['Git', 'Docker', 'Linux', 'Node.js', 'Express', 'MongoDB'] },
 ]
